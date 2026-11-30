@@ -36,6 +36,7 @@ class ProofPaymentDetail extends Entity
     protected ?string $billCountryCode;
     protected ?string $billRegionName;
     protected ?string $billRegionShortcut;
+    protected ?string $billPeppolEndpointId;
     protected ?string $vatId;
     protected ?string $taxId;
     protected ?string $companyId;
@@ -305,6 +306,17 @@ class ProofPaymentDetail extends Entity
     public function setBillRegionShortcut(?string $billRegionShortcut): static
     {
         $this->billRegionShortcut = $billRegionShortcut;
+        return $this;
+    }
+
+    public function getBillPeppolEndpointId(): ?string
+    {
+        return $this->billPeppolEndpointId;
+    }
+
+    public function setBillPeppolEndpointId(?string $billPeppolEndpointId): static
+    {
+        $this->billPeppolEndpointId = $billPeppolEndpointId;
         return $this;
     }
 
