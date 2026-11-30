@@ -258,6 +258,7 @@ class EndpointMap
             '/api/credit-notes/{code}' => 'Shoptet\Api\Sdk\Php\Endpoint\CreditNotes\UpdateCreditNote',
             '/api/credit-notes/{code}/item/{id}' => 'Shoptet\Api\Sdk\Php\Endpoint\CreditNotes\UpdateCreditNoteItem',
             '/api/stocks/{stockId}/movements' => 'Shoptet\Api\Sdk\Php\Endpoint\Stocks\UpdateQuantityInStock',
+            '/api/suppliers/{guid}' => 'Shoptet\Api\Sdk\Php\Endpoint\Suppliers\UpdateSupplier',
             '/api/brands/{code}' => 'Shoptet\Api\Sdk\Php\Endpoint\Brands\UpdateBrand',
             '/api/customers/{guid}' => 'Shoptet\Api\Sdk\Php\Endpoint\Customers\UpdateCustomer',
             '/api/customers/{guid}/accounts/{accountGuid}' => 'Shoptet\Api\Sdk\Php\Endpoint\CustomerAccounts\UpdateCustomerAccount',

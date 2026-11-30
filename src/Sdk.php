@@ -448,6 +448,8 @@ use Shoptet\Api\Sdk\Php\Endpoint\Suppliers\CreateSupplier;
 use Shoptet\Api\Sdk\Php\Endpoint\Suppliers\CreateSupplierRequest\CreateSupplierRequest;
 use Shoptet\Api\Sdk\Php\Endpoint\Suppliers\GetDetailOfSupplier;
 use Shoptet\Api\Sdk\Php\Endpoint\Suppliers\GetListOfSuppliers;
+use Shoptet\Api\Sdk\Php\Endpoint\Suppliers\UpdateSupplier;
+use Shoptet\Api\Sdk\Php\Endpoint\Suppliers\UpdateSupplierRequest\UpdateSupplierRequest;
 use Shoptet\Api\Sdk\Php\Endpoint\SurchargeParameters\CreateSurchargeParameter;
 use Shoptet\Api\Sdk\Php\Endpoint\SurchargeParameters\CreateSurchargeParameterRequest\CreateSurchargeParameterRequest;
 use Shoptet\Api\Sdk\Php\Endpoint\SurchargeParameters\CreateSurchargeParameterValue;
@@ -6358,6 +6360,34 @@ class Sdk
         return self::getEndpointFactory()
             ->createEndpoint(GetDetailOfSupplier::class)
             ->addPathParam('guid', $guid)
+            ->setQueryParams($queryParams)
+            ->execute();
+    }
+
+    /**
+     * @param string $guid [1e3f3f3f-3f3f-63ca-b93f-02423f1f0005] supplier GUID
+     * @param array<string, mixed>|UpdateSupplierRequest $requestBody
+     * @param array{
+     *     language?: string,
+     * } $queryParams
+     *
+     * @return ResponseInterface
+     *
+     * @throws LogicException
+     * @throws RuntimeException
+     * @throws ReflectionException
+     *
+     * @see https://api.docs.shoptet.com/shoptet-api/openapi/Suppliers/updatesupplier
+     */
+    public static function updateSupplier(
+        string $guid,
+        array|UpdateSupplierRequest $requestBody,
+        array $queryParams = [],
+    ): ResponseInterface {
+        return self::getEndpointFactory()
+            ->createEndpoint(UpdateSupplier::class)
+            ->addPathParam('guid', $guid)
+            ->setBody($requestBody)
             ->setQueryParams($queryParams)
             ->execute();
     }
