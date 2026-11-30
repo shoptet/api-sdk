@@ -39,6 +39,7 @@ require_once __DIR__ . '/src/Component/Entity/ArticleUrls.php';
 require_once __DIR__ . '/src/Component/Entity/AvailabilityShort.php';
 require_once __DIR__ . '/src/Component/Entity/BillingAddress.php';
 require_once __DIR__ . '/src/Component/Entity/BillingAddressCustomer.php';
+require_once __DIR__ . '/src/Component/Entity/BillingAddressWithPeppolId.php';
 require_once __DIR__ . '/src/Component/Entity/BillingMethod.php';
 require_once __DIR__ . '/src/Component/Entity/Brand.php';
 require_once __DIR__ . '/src/Component/Entity/BrandBatchCreate.php';

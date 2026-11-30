@@ -28,7 +28,7 @@ class CreditNote extends Entity
     protected TypeWeightUnlimited $weight;
     protected TypeWeightUnlimited $completePackageWeight;
     protected ?BillingMethod $billingMethod;
-    protected BillingAddress $billingAddress;
+    protected BillingAddressWithPeppolId $billingAddress;
     protected ?Address $deliveryAddress;
     protected bool $addressesEqual;
     protected Price $price;
@@ -227,12 +227,12 @@ class CreditNote extends Entity
         return $this;
     }
 
-    public function getBillingAddress(): BillingAddress
+    public function getBillingAddress(): BillingAddressWithPeppolId
     {
         return $this->billingAddress;
     }
 
-    public function setBillingAddress(BillingAddress $billingAddress): static
+    public function setBillingAddress(BillingAddressWithPeppolId $billingAddress): static
     {
         $this->billingAddress = $billingAddress;
         return $this;

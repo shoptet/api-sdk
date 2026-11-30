@@ -13,7 +13,7 @@ class DeliveryNote extends Entity
     protected ?string $internalOrderNumber;
     protected TypeDateTimeNullable $creationTime;
     protected TypeDateTimeNullable $changeTime;
-    protected BillingAddress $billingAddress;
+    protected BillingAddressWithPeppolId $billingAddress;
     protected ?Address $deliveryAddress;
     protected bool $addressesEqual;
     protected DocumentCustomer $customer;
@@ -86,12 +86,12 @@ class DeliveryNote extends Entity
         return $this;
     }
 
-    public function getBillingAddress(): BillingAddress
+    public function getBillingAddress(): BillingAddressWithPeppolId
     {
         return $this->billingAddress;
     }
 
-    public function setBillingAddress(BillingAddress $billingAddress): static
+    public function setBillingAddress(BillingAddressWithPeppolId $billingAddress): static
     {
         $this->billingAddress = $billingAddress;
         return $this;
