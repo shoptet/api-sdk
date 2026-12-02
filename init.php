@@ -89,6 +89,7 @@ require_once __DIR__ . '/src/Component/Entity/DocumentItemsWithPrice/DisplayPric
 require_once __DIR__ . '/src/Component/Entity/DocumentItemsWithPrice/ItemPriceVatBreakdown.php';
 require_once __DIR__ . '/src/Component/Entity/EetEvidenceUnit.php';
 require_once __DIR__ . '/src/Component/Entity/EetEvidenceUnit/Certificate.php';
+require_once __DIR__ . '/src/Component/Entity/EetRecordRegistration.php';
 require_once __DIR__ . '/src/Component/Entity/Entity.php';
 require_once __DIR__ . '/src/Component/Entity/EntityCollection.php';
 require_once __DIR__ . '/src/Component/Entity/EntityCollectionInterface.php';
@@ -932,6 +933,10 @@ require_once __DIR__ . '/src/Endpoint/EET/GetListOfEetRecordsResponse/GetListOfE
 require_once __DIR__ . '/src/Endpoint/EET/GetListOfEetRecordsResponse/GetListOfEetRecordsResponse/Data/Records/Item/SourceCurrency.php';
 require_once __DIR__ . '/src/Endpoint/EET/GetListOfEetRecordsResponse/GetListOfEetRecordsResponse/Data/Records/Item/Warnings.php';
 require_once __DIR__ . '/src/Endpoint/EET/GetListOfEetRecordsResponse/GetListOfEetRecordsResponse/Data/Records/Item/Warnings/Item.php';
+require_once __DIR__ . '/src/Endpoint/EET/RegisterEetRecordForDocument.php';
+require_once __DIR__ . '/src/Endpoint/EET/RegisterEetRecordForDocumentRequest/RegisterEetRecordForDocumentRequest.php';
+require_once __DIR__ . '/src/Endpoint/EET/RegisterEetRecordForDocumentResponse/RegisterEetRecordForDocumentResponse.php';
+require_once __DIR__ . '/src/Endpoint/EET/RegisterEetRecordForDocumentResponse/RegisterEetRecordForDocumentResponse/Data.php';
 require_once __DIR__ . '/src/Endpoint/EmailDistributionLists/CreateEmailDistributionList.php';
 require_once __DIR__ . '/src/Endpoint/EmailDistributionLists/CreateEmailDistributionListRequest/CreateEmailDistributionListRequest.php';
 require_once __DIR__ . '/src/Endpoint/EmailDistributionLists/CreateEmailDistributionListRequest/CreateEmailDistributionListRequest/Data.php';

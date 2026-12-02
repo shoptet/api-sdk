@@ -329,6 +329,7 @@ class EndpointMap
             '/api/invoices/{code}/credit-note' => 'Shoptet\Api\Sdk\Php\Endpoint\CreditNotes\CreateCreditNoteFromInvoice',
             '/api/proof-payments/{code}/credit-note' => 'Shoptet\Api\Sdk\Php\Endpoint\CreditNotes\CreateCreditNoteFromProofOfPayment',
             '/api/credit-notes/{code}/item' => 'Shoptet\Api\Sdk\Php\Endpoint\CreditNotes\CreateCreditNoteItem',
+            '/api/eet/records/{documentType}/{code}' => 'Shoptet\Api\Sdk\Php\Endpoint\EET\RegisterEetRecordForDocument',
             '/api/suppliers' => 'Shoptet\Api\Sdk\Php\Endpoint\Suppliers\CreateSupplier',
             '/api/brands' => 'Shoptet\Api\Sdk\Php\Endpoint\Brands\CreateBrand',
             '/api/brands/batch' => 'Shoptet\Api\Sdk\Php\Endpoint\Brands\CreateBrandBatch',

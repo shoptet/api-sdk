@@ -166,6 +166,8 @@ use Shoptet\Api\Sdk\Php\Endpoint\Discussions\UpdateDiscussionPost;
 use Shoptet\Api\Sdk\Php\Endpoint\Discussions\UpdateDiscussionPostRequest\UpdateDiscussionPostRequest;
 use Shoptet\Api\Sdk\Php\Endpoint\EET\GetListOfEetEvidenceUnits;
 use Shoptet\Api\Sdk\Php\Endpoint\EET\GetListOfEetRecords;
+use Shoptet\Api\Sdk\Php\Endpoint\EET\RegisterEetRecordForDocument;
+use Shoptet\Api\Sdk\Php\Endpoint\EET\RegisterEetRecordForDocumentRequest\RegisterEetRecordForDocumentRequest;
 use Shoptet\Api\Sdk\Php\Endpoint\EmailDistributionLists\CreateEmailDistributionList;
 use Shoptet\Api\Sdk\Php\Endpoint\EmailDistributionLists\CreateEmailDistributionListRequest\CreateEmailDistributionListRequest;
 use Shoptet\Api\Sdk\Php\Endpoint\EmailDistributionLists\CreateEmailsDistributionList;
@@ -5944,6 +5946,9 @@ class Sdk
      *     paymentMethodGuid?: string,
      *     adminUserId?: string,
      *     orderCode?: string,
+     *     id?: string,
+     *     invoiceCode?: string,
+     *     creditNoteCode?: string,
      * } $queryParams
      *
      * @return ResponseInterface
@@ -5957,6 +5962,37 @@ class Sdk
     {
         return self::getEndpointFactory()
             ->createEndpoint(GetListOfEetRecords::class)
+            ->setQueryParams($queryParams)
+            ->execute();
+    }
+
+    /**
+     * @param string $documentType [orders] Type of the document the payment belongs to
+     * @param string $code [2026000017] Document code
+     * @param array<string, mixed>|RegisterEetRecordForDocumentRequest $requestBody
+     * @param array{
+     *     language?: string,
+     * } $queryParams
+     *
+     * @return ResponseInterface
+     *
+     * @throws LogicException
+     * @throws RuntimeException
+     * @throws ReflectionException
+     *
+     * @see https://api.docs.shoptet.com/shoptet-api/openapi/EET/registereetrecordfordocument
+     */
+    public static function registerEetRecordForDocument(
+        string $documentType,
+        string $code,
+        array|RegisterEetRecordForDocumentRequest $requestBody,
+        array $queryParams = [],
+    ): ResponseInterface {
+        return self::getEndpointFactory()
+            ->createEndpoint(RegisterEetRecordForDocument::class)
+            ->addPathParam('documentType', $documentType)
+            ->addPathParam('code', $code)
+            ->setBody($requestBody)
             ->setQueryParams($queryParams)
             ->execute();
     }

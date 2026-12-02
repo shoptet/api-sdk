@@ -28,6 +28,9 @@ class GetListOfEetRecords extends PageableGet
         'paymentMethodGuid' => false,
         'adminUserId' => false,
         'orderCode' => false,
+        'id' => false,
+        'invoiceCode' => false,
+        'creditNoteCode' => false,
     ];
 
     public function getRequestEntityClass(): null
