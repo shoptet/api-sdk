@@ -8,6 +8,7 @@ use Shoptet\Api\Sdk\Php\Component\Entity\Customer\DeliveryAddress;
 use Shoptet\Api\Sdk\Php\Component\Entity\Customer\Remarks;
 use Shoptet\Api\Sdk\Php\Component\ValueObject\TypeDateNullable;
 use Shoptet\Api\Sdk\Php\Component\ValueObject\TypeDateTimeNullable;
+use Shoptet\Api\Sdk\Php\Component\ValueObject\TypeGuidNullable;
 use Shoptet\Api\Sdk\Php\Component\ValueObject\TypeGuidUnlimited;
 use Shoptet\Api\Sdk\Php\Component\ValueObject\TypePriceRatio;
 
@@ -20,6 +21,7 @@ class Customer extends Entity
     protected TypeDateTimeNullable $changeTime;
     protected ?CustomerGroup $customerGroup;
     protected ?Pricelist $priceList;
+    protected TypeGuidNullable $salesChannelGuid;
     protected ?string $remark;
     protected TypePriceRatio $priceRatio;
     protected TypeDateNullable $birthDate;
@@ -102,6 +104,17 @@ class Customer extends Entity
     public function setPriceList(?Pricelist $priceList): static
     {
         $this->priceList = $priceList;
+        return $this;
+    }
+
+    public function getSalesChannelGuid(): TypeGuidNullable
+    {
+        return $this->salesChannelGuid;
+    }
+
+    public function setSalesChannelGuid(TypeGuidNullable $salesChannelGuid): static
+    {
+        $this->salesChannelGuid = $salesChannelGuid;
         return $this;
     }
 

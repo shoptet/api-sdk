@@ -2,6 +2,7 @@
 
 namespace Shoptet\Api\Sdk\Php\Component\Entity;
 
+use Shoptet\Api\Sdk\Php\Component\ValueObject\TypeGuidNullable;
 use Shoptet\Api\Sdk\Php\Component\ValueObject\TypePriceRatio;
 
 class CustomerCreate extends Entity
@@ -12,6 +13,7 @@ class CustomerCreate extends Entity
     protected ?bool $disabledOrders;
     protected ?string $customerGroupCode;
     protected ?int $pricelistId;
+    protected ?TypeGuidNullable $salesChannelGuid;
     protected ?BillingAddressCustomer $billingAddress;
     protected CustomerAccount $account;
 
@@ -78,6 +80,17 @@ class CustomerCreate extends Entity
     public function setPricelistId(?int $pricelistId): static
     {
         $this->pricelistId = $pricelistId;
+        return $this;
+    }
+
+    public function getSalesChannelGuid(): ?TypeGuidNullable
+    {
+        return $this->salesChannelGuid;
+    }
+
+    public function setSalesChannelGuid(?TypeGuidNullable $salesChannelGuid): static
+    {
+        $this->salesChannelGuid = $salesChannelGuid;
         return $this;
     }
 
