@@ -20,6 +20,7 @@ class UpdatePaymentStatus extends Patch
         'language' => false,
         'suppressDocumentGeneration' => false,
         'suppressEmailSending' => false,
+        'suppressPeppolDispatch' => false,
     ];
 
     public function getRequestEntityClass(): string
