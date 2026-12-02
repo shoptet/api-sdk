@@ -5222,6 +5222,7 @@ class Sdk
      * @param array<string, mixed>|CreateProofPaymentRequest $requestBody
      * @param array{
      *     language?: string,
+     *     suppressPeppolDispatch?: string,
      * } $queryParams
      *
      * @return ResponseInterface
@@ -5370,6 +5371,7 @@ class Sdk
      * @param string $code [2015000001]
      * @param array{
      *     language?: string,
+     *     suppressPeppolDispatch?: string,
      * } $queryParams
      *
      * @return ResponseInterface
@@ -5416,6 +5418,7 @@ class Sdk
      * @param string $code [2015000170]
      * @param array{
      *     language?: string,
+     *     suppressPeppolDispatch?: string,
      * } $queryParams
      *
      * @return ResponseInterface
@@ -7387,6 +7390,7 @@ class Sdk
      *     language?: string,
      *     suppressDocumentGeneration?: string,
      *     suppressEmailSending?: string,
+     *     suppressPeppolDispatch?: string,
      * } $queryParams
      *
      * @return ResponseInterface
