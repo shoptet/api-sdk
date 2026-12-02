@@ -15,6 +15,8 @@ class Data extends Entity
 {
     protected TypeGuid $guid;
     protected ?string $orderCode;
+    protected ?string $referenceId;
+    protected ?string $paymentReference;
     protected ?ShipmentSenderRecipientAddress $sender;
     protected ?ShipmentSenderRecipientAddress $recipient;
 
@@ -50,6 +52,28 @@ class Data extends Entity
     public function setOrderCode(?string $orderCode): static
     {
         $this->orderCode = $orderCode;
+        return $this;
+    }
+
+    public function getReferenceId(): ?string
+    {
+        return $this->referenceId;
+    }
+
+    public function setReferenceId(?string $referenceId): static
+    {
+        $this->referenceId = $referenceId;
+        return $this;
+    }
+
+    public function getPaymentReference(): ?string
+    {
+        return $this->paymentReference;
+    }
+
+    public function setPaymentReference(?string $paymentReference): static
+    {
+        $this->paymentReference = $paymentReference;
         return $this;
     }
 
