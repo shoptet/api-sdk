@@ -25,6 +25,7 @@ class GetListOfCustomers extends PageableGet
         'creationTimeTo' => false,
         'changeTimeFrom' => false,
         'changeTimeTo' => false,
+        'salesChannelGuid' => false,
     ];
 
     public function getRequestEntityClass(): null

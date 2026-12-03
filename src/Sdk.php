@@ -6611,6 +6611,7 @@ class Sdk
      *     creationTimeTo?: string,
      *     changeTimeFrom?: string,
      *     changeTimeTo?: string,
+     *     salesChannelGuid?: string,
      *     itemsPerPage?: string,
      * } $queryParams
      *

@@ -4,6 +4,7 @@ namespace Shoptet\Api\Sdk\Php\Endpoint\Customers\UpdateCustomerRequest\UpdateCus
 
 use Shoptet\Api\Sdk\Php\Component\Entity\BillingAddressCustomer;
 use Shoptet\Api\Sdk\Php\Component\Entity\Entity;
+use Shoptet\Api\Sdk\Php\Component\ValueObject\TypeGuidNullable;
 use Shoptet\Api\Sdk\Php\Component\ValueObject\TypePriceRatio;
 
 class Data extends Entity
@@ -14,6 +15,7 @@ class Data extends Entity
     protected ?bool $disabledOrders;
     protected ?string $customerGroupCode;
     protected ?int $pricelistId;
+    protected ?TypeGuidNullable $salesChannelGuid;
     protected ?BillingAddressCustomer $billingAddress;
 
     public function getRemark(): ?string
@@ -79,6 +81,17 @@ class Data extends Entity
     public function setPricelistId(?int $pricelistId): static
     {
         $this->pricelistId = $pricelistId;
+        return $this;
+    }
+
+    public function getSalesChannelGuid(): ?TypeGuidNullable
+    {
+        return $this->salesChannelGuid;
+    }
+
+    public function setSalesChannelGuid(?TypeGuidNullable $salesChannelGuid): static
+    {
+        $this->salesChannelGuid = $salesChannelGuid;
         return $this;
     }
 
