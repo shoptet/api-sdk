@@ -4,6 +4,7 @@ namespace Shoptet\Api\Sdk\Php\Endpoint\Customers\GetListOfCustomersResponse\GetL
 
 use Shoptet\Api\Sdk\Php\Component\Entity\Entity;
 use Shoptet\Api\Sdk\Php\Component\ValueObject\TypeDateTimeNullable;
+use Shoptet\Api\Sdk\Php\Component\ValueObject\TypeGuidNullable;
 use Shoptet\Api\Sdk\Php\Component\ValueObject\TypeGuidUnlimited;
 
 class Item extends Entity
@@ -13,6 +14,7 @@ class Item extends Entity
     protected TypeDateTimeNullable $changeTime;
     protected ?string $billCompany;
     protected ?string $billFullName;
+    protected TypeGuidNullable $salesChannelGuid;
     protected string $adminUrl;
 
     public function getGuid(): TypeGuidUnlimited
@@ -67,6 +69,17 @@ class Item extends Entity
     public function setBillFullName(?string $billFullName): static
     {
         $this->billFullName = $billFullName;
+        return $this;
+    }
+
+    public function getSalesChannelGuid(): TypeGuidNullable
+    {
+        return $this->salesChannelGuid;
+    }
+
+    public function setSalesChannelGuid(TypeGuidNullable $salesChannelGuid): static
+    {
+        $this->salesChannelGuid = $salesChannelGuid;
         return $this;
     }
 
