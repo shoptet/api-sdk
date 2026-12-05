@@ -15,7 +15,7 @@ use Shoptet\Api\Sdk\Php\Endpoint\Post;
 class CreateCreditNoteFromProofOfPayment extends Post
 {
     protected array $supportedPathParams = ['code' => true];
-    protected array $supportedQueryParams = ['language' => false];
+    protected array $supportedQueryParams = ['language' => false, 'suppressPeppolDispatch' => false];
 
     public function getRequestEntityClass(): string
     {
