@@ -15,7 +15,12 @@ use Shoptet\Api\Sdk\Php\Endpoint\Post;
 class CreateInvoiceFromProformaInvoice extends Post
 {
     protected array $supportedPathParams = ['code' => true];
-    protected array $supportedQueryParams = ['language' => false, 'suppressExistenceCheck' => false];
+
+    protected array $supportedQueryParams = [
+        'language' => false,
+        'suppressExistenceCheck' => false,
+        'suppressPeppolDispatch' => false,
+    ];
 
     public function getRequestEntityClass(): string
     {

@@ -15,7 +15,7 @@ use Shoptet\Api\Sdk\Php\Endpoint\Post;
 class OrderBatchInsertion extends Post
 {
     protected array $supportedPathParams = [];
-    protected array $supportedQueryParams = ['language' => false];
+    protected array $supportedQueryParams = ['language' => false, 'suppressPeppolDispatch' => false];
 
     public function getRequestEntityClass(): string
     {

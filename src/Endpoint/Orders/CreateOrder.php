@@ -25,6 +25,7 @@ class CreateOrder extends Post
         'suppressHistoricalMandatoryFields' => false,
         'suppressHistoricalPaymentChecking' => false,
         'suppressHistoricalShippingChecking' => false,
+        'suppressPeppolDispatch' => false,
     ];
 
     public function getRequestEntityClass(): string

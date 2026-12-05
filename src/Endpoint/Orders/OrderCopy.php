@@ -15,7 +15,7 @@ use Shoptet\Api\Sdk\Php\Endpoint\Post;
 class OrderCopy extends Post
 {
     protected array $supportedPathParams = ['code' => true];
-    protected array $supportedQueryParams = ['language' => false, 'include' => false];
+    protected array $supportedQueryParams = ['language' => false, 'include' => false, 'suppressPeppolDispatch' => false];
 
     public function getRequestEntityClass(): string
     {
