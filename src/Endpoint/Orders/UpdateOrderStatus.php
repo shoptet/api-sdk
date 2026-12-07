@@ -21,6 +21,7 @@ class UpdateOrderStatus extends Patch
         'suppressDocumentGeneration' => false,
         'suppressEmailSending' => false,
         'suppressSmsSending' => false,
+        'suppressPeppolDispatch' => false,
     ];
 
     public function getRequestEntityClass(): string

@@ -3667,6 +3667,7 @@ class Sdk
      * @param string $guid [93bc0dbe-7481-11e8-8216-002590dad85e] Shipment GUID.
      * @param array{
      *     language?: string,
+     *     suppressPeppolDispatch?: string,
      * } $queryParams
      *
      * @return ResponseInterface
@@ -3761,6 +3762,7 @@ class Sdk
      * @param string $code [110] Shipment carrier identifier.
      * @param array{
      *     language?: string,
+     *     suppressPeppolDispatch?: string,
      * } $queryParams
      *
      * @return ResponseInterface
@@ -3830,6 +3832,7 @@ class Sdk
      *     suppressHistoricalMandatoryFields?: string,
      *     suppressHistoricalPaymentChecking?: string,
      *     suppressHistoricalShippingChecking?: string,
+     *     suppressPeppolDispatch?: string,
      * } $queryParams
      *
      * @return ResponseInterface
@@ -3920,6 +3923,7 @@ class Sdk
      *     suppressDocumentGeneration?: string,
      *     suppressEmailSending?: string,
      *     suppressSmsSending?: string,
+     *     suppressPeppolDispatch?: string,
      * } $queryParams
      *
      * @return ResponseInterface
@@ -4051,6 +4055,7 @@ class Sdk
      * @param array{
      *     language?: string,
      *     suppressProductGuidCheck?: string,
+     *     suppressPeppolDispatch?: string,
      * } $queryParams
      *
      * @return ResponseInterface
@@ -4415,6 +4420,7 @@ class Sdk
      *     suppressDocumentGeneration?: string,
      *     suppressEmailSending?: string,
      *     suppressSmsSending?: string,
+     *     suppressPeppolDispatch?: string,
      * } $queryParams
      *
      * @return ResponseInterface
@@ -4444,6 +4450,7 @@ class Sdk
      * @param array{
      *     language?: string,
      *     include?: string,
+     *     suppressPeppolDispatch?: string,
      * } $queryParams
      *
      * @return ResponseInterface
@@ -4591,6 +4598,7 @@ class Sdk
      * @param array<string, mixed>|OrderBatchInsertionRequest $requestBody
      * @param array{
      *     language?: string,
+     *     suppressPeppolDispatch?: string,
      * } $queryParams
      *
      * @return ResponseInterface
@@ -4852,6 +4860,7 @@ class Sdk
      * @param array{
      *     language?: string,
      *     suppressExistenceCheck?: string,
+     *     suppressPeppolDispatch?: string,
      * } $queryParams
      *
      * @return ResponseInterface
@@ -4910,6 +4919,7 @@ class Sdk
      * @param array{
      *     language?: string,
      *     suppressExistenceCheck?: string,
+     *     suppressPeppolDispatch?: string,
      * } $queryParams
      *
      * @return ResponseInterface
@@ -5707,6 +5717,7 @@ class Sdk
      * @param array{
      *     language?: string,
      *     include?: string,
+     *     suppressPeppolDispatch?: string,
      * } $queryParams
      *
      * @return ResponseInterface
@@ -5735,6 +5746,7 @@ class Sdk
      * @param array<string, mixed>|CreateCreditNoteFromProofOfPaymentRequest $requestBody
      * @param array{
      *     language?: string,
+     *     suppressPeppolDispatch?: string,
      * } $queryParams
      *
      * @return ResponseInterface

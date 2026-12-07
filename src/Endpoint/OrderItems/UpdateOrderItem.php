@@ -15,7 +15,12 @@ use Shoptet\Api\Sdk\Php\Endpoint\Patch;
 class UpdateOrderItem extends Patch
 {
     protected array $supportedPathParams = ['code' => true, 'id' => true];
-    protected array $supportedQueryParams = ['language' => false, 'suppressProductGuidCheck' => false];
+
+    protected array $supportedQueryParams = [
+        'language' => false,
+        'suppressProductGuidCheck' => false,
+        'suppressPeppolDispatch' => false,
+    ];
 
     public function getRequestEntityClass(): string
     {
