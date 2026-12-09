@@ -39,6 +39,7 @@ class CreditNote extends Entity
     protected bool $vatPayer;
     protected ?string $vatMode;
     protected ?string $reasonRemark;
+    protected ?PeppolDocumentStatus $peppol;
 
     public function getCode(): string
     {
@@ -345,6 +346,17 @@ class CreditNote extends Entity
     public function setReasonRemark(?string $reasonRemark): static
     {
         $this->reasonRemark = $reasonRemark;
+        return $this;
+    }
+
+    public function getPeppol(): ?PeppolDocumentStatus
+    {
+        return $this->peppol;
+    }
+
+    public function setPeppol(?PeppolDocumentStatus $peppol): static
+    {
+        $this->peppol = $peppol;
         return $this;
     }
 }

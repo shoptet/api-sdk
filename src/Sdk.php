@@ -5260,6 +5260,7 @@ class Sdk
      * @param string $code [P--2015000170-1]
      * @param array{
      *     language?: string,
+     *     include?: string,
      * } $queryParams
      *
      * @return ResponseInterface
@@ -5331,6 +5332,7 @@ class Sdk
     /**
      * @param array{
      *     language?: string,
+     *     include?: string,
      *     creationTimeFrom?: string,
      *     creationTimeTo?: string,
      *     changeTimeFrom?: string,

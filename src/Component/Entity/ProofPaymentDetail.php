@@ -66,6 +66,7 @@ class ProofPaymentDetail extends Entity
     protected ?ProofPaymentVatBreakdown $vatBreakdown;
     protected ?string $vatMode;
     protected TypeExchangeRate $invoicingExchangeRate;
+    protected ?PeppolDocumentStatus $peppol;
 
     public function getCode(): string
     {
@@ -620,6 +621,17 @@ class ProofPaymentDetail extends Entity
     public function setInvoicingExchangeRate(TypeExchangeRate $invoicingExchangeRate): static
     {
         $this->invoicingExchangeRate = $invoicingExchangeRate;
+        return $this;
+    }
+
+    public function getPeppol(): ?PeppolDocumentStatus
+    {
+        return $this->peppol;
+    }
+
+    public function setPeppol(?PeppolDocumentStatus $peppol): static
+    {
+        $this->peppol = $peppol;
         return $this;
     }
 }
