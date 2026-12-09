@@ -39,6 +39,7 @@ class Invoice extends Entity
     protected ?string $vatMode;
     protected ProofPaymentsForInvoice $proofPayments;
     protected ?bool $paid;
+    protected ?PeppolDocumentStatus $peppol;
 
     public function getCode(): string
     {
@@ -334,6 +335,17 @@ class Invoice extends Entity
     public function setPaid(?bool $paid): static
     {
         $this->paid = $paid;
+        return $this;
+    }
+
+    public function getPeppol(): ?PeppolDocumentStatus
+    {
+        return $this->peppol;
+    }
+
+    public function setPeppol(?PeppolDocumentStatus $peppol): static
+    {
+        $this->peppol = $peppol;
         return $this;
     }
 }
