@@ -1458,6 +1458,11 @@ require_once __DIR__ . '/src/Endpoint/PaymentMethods/GetListingOfPaymentMethodsR
 require_once __DIR__ . '/src/Endpoint/PaymentMethods/GetListingOfPaymentMethodsResponse/GetListingOfPaymentMethodsResponse/Data/PaymentMethods.php';
 require_once __DIR__ . '/src/Endpoint/PaymentMethods/GetListingOfPaymentMethodsResponse/GetListingOfPaymentMethodsResponse/Data/PaymentMethods/Item.php';
 require_once __DIR__ . '/src/Endpoint/PaymentMethods/GetListingOfPaymentMethodsResponse/GetListingOfPaymentMethodsResponse/Data/PaymentMethods/Item/PaymentType.php';
+require_once __DIR__ . '/src/Endpoint/Peppol/GetListOfPeppolDocuments.php';
+require_once __DIR__ . '/src/Endpoint/Peppol/GetListOfPeppolDocumentsResponse/GetListOfPeppolDocumentsResponse.php';
+require_once __DIR__ . '/src/Endpoint/Peppol/GetListOfPeppolDocumentsResponse/GetListOfPeppolDocumentsResponse/Data.php';
+require_once __DIR__ . '/src/Endpoint/Peppol/GetListOfPeppolDocumentsResponse/GetListOfPeppolDocumentsResponse/Data/Documents.php';
+require_once __DIR__ . '/src/Endpoint/Peppol/GetListOfPeppolDocumentsResponse/GetListOfPeppolDocumentsResponse/Data/Documents/Item.php';
 require_once __DIR__ . '/src/Endpoint/Post.php';
 require_once __DIR__ . '/src/Endpoint/PriceListPrices/GetAllPriceListPricesSnapshot.php';
 require_once __DIR__ . '/src/Endpoint/PriceListPrices/GetAllPriceListPricesSnapshotResponse/GetAllPriceListPricesSnapshotResponse.php';
