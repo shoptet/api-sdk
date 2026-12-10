@@ -146,6 +146,7 @@ class EndpointMap
             '/api/credit-notes/changes' => 'Shoptet\Api\Sdk\Php\Endpoint\CreditNotes\GetLastCreditNoteChanges',
             '/api/eet/evidence-units' => 'Shoptet\Api\Sdk\Php\Endpoint\EET\GetListOfEetEvidenceUnits',
             '/api/eet/records' => 'Shoptet\Api\Sdk\Php\Endpoint\EET\GetListOfEetRecords',
+            '/api/peppol/documents' => 'Shoptet\Api\Sdk\Php\Endpoint\Peppol\GetListOfPeppolDocuments',
             '/api/delivery-notes' => 'Shoptet\Api\Sdk\Php\Endpoint\DeliveryNotes\GetListOfDeliveryNotes',
             '/api/delivery-notes/snapshot' => 'Shoptet\Api\Sdk\Php\Endpoint\DeliveryNotes\GetListOfAllDeliveryNotes',
             '/api/delivery-notes/{code}' => 'Shoptet\Api\Sdk\Php\Endpoint\DeliveryNotes\GetDetailOfDeliveryNote',

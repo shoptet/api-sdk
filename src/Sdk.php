@@ -299,6 +299,7 @@ use Shoptet\Api\Sdk\Php\Endpoint\PaymentMethods\CreatePaymentMethod;
 use Shoptet\Api\Sdk\Php\Endpoint\PaymentMethods\CreatePaymentMethodRequest\CreatePaymentMethodRequest;
 use Shoptet\Api\Sdk\Php\Endpoint\PaymentMethods\DeletePaymentMethod;
 use Shoptet\Api\Sdk\Php\Endpoint\PaymentMethods\GetListingOfPaymentMethods;
+use Shoptet\Api\Sdk\Php\Endpoint\Peppol\GetListOfPeppolDocuments;
 use Shoptet\Api\Sdk\Php\Endpoint\PriceListPrices\GetAllPriceListPricesSnapshot;
 use Shoptet\Api\Sdk\Php\Endpoint\PriceListPrices\GetPriceListPrices;
 use Shoptet\Api\Sdk\Php\Endpoint\PriceListPrices\GetPriceListPricesSnapshot;
@@ -6007,6 +6008,34 @@ class Sdk
             ->addPathParam('documentType', $documentType)
             ->addPathParam('code', $code)
             ->setBody($requestBody)
+            ->setQueryParams($queryParams)
+            ->execute();
+    }
+
+    /**
+     * @param array{
+     *     language?: string,
+     *     page?: int,
+     *     itemsPerPage?: int,
+     *     changedFrom?: string,
+     *     changedTo?: string,
+     *     states?: string,
+     *     documentType?: string,
+     *     code?: string,
+     *     itemsPerPage?: string,
+     * } $queryParams
+     *
+     * @return ResponseInterface
+     *
+     * @throws LogicException
+     * @throws RuntimeException
+     *
+     * @see https://api.docs.shoptet.com/shoptet-api/openapi/Peppol/getlistofpeppoldocuments
+     */
+    public static function getListOfPeppolDocuments(array $queryParams = []): ResponseInterface
+    {
+        return self::getEndpointFactory()
+            ->createEndpoint(GetListOfPeppolDocuments::class)
             ->setQueryParams($queryParams)
             ->execute();
     }
