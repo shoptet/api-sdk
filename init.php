@@ -395,6 +395,7 @@ require_once __DIR__ . '/src/Component/ValueObject/TypePositiveAmountNullable.ph
 require_once __DIR__ . '/src/Component/ValueObject/TypePrice.php';
 require_once __DIR__ . '/src/Component/ValueObject/TypePriceNullable.php';
 require_once __DIR__ . '/src/Component/ValueObject/TypePriceRatio.php';
+require_once __DIR__ . '/src/Component/ValueObject/TypeProductGuid.php';
 require_once __DIR__ . '/src/Component/ValueObject/TypeProductPriceRatio.php';
 require_once __DIR__ . '/src/Component/ValueObject/TypeSpecSymbol.php';
 require_once __DIR__ . '/src/Component/ValueObject/TypeSpecSymbolNullable.php';
