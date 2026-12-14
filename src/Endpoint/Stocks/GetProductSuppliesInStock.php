@@ -23,6 +23,8 @@ class GetProductSuppliesInStock extends PageableGet
         'code' => false,
         'onlyWithClaim' => false,
         'changedFrom' => false,
+        'amountFrom' => false,
+        'amountTo' => false,
         'include' => false,
     ];
 

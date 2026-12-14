@@ -3788,6 +3788,10 @@ class Sdk
      *     page?: int,
      *     itemsPerPage?: int,
      *     statusId?: string,
+     *     statusIds?: string,
+     *     paid?: string,
+     *     priceFrom?: string,
+     *     priceTo?: string,
      *     shippingGuid?: string,
      *     shippingCompanyCode?: string,
      *     paymentMethodGuid?: string,
@@ -3805,6 +3809,7 @@ class Sdk
      *     sourceId?: string,
      *     orderCodes?: string,
      *     itemsPerPage?: string,
+     *     sort?: string,
      * } $queryParams
      *
      * @return ResponseInterface
@@ -3885,6 +3890,10 @@ class Sdk
      *     include?: string,
      *     orderCodes?: string,
      *     statusId?: string,
+     *     statusIds?: string,
+     *     paid?: string,
+     *     priceFrom?: string,
+     *     priceTo?: string,
      *     shippingGuid?: string,
      *     shippingCompanyCode?: string,
      *     paymentMethodGuid?: string,
@@ -6275,7 +6284,9 @@ class Sdk
      *     itemsPerPage?: int,
      *     lastId?: string,
      *     changeTimeFrom?: string,
+     *     changeTimeTo?: string,
      *     orderCode?: string,
+     *     code?: string,
      *     include?: string,
      *     itemsPerPage?: string,
      * } $queryParams
@@ -6356,6 +6367,8 @@ class Sdk
      *     code?: string,
      *     onlyWithClaim?: string,
      *     changedFrom?: string,
+     *     amountFrom?: string,
+     *     amountTo?: string,
      *     include?: string,
      *     itemsPerPage?: string,
      * } $queryParams

@@ -20,6 +20,10 @@ class GetListOfOrders extends PageableGet
         'page' => false,
         'itemsPerPage' => false,
         'statusId' => false,
+        'statusIds' => false,
+        'paid' => false,
+        'priceFrom' => false,
+        'priceTo' => false,
         'shippingGuid' => false,
         'shippingCompanyCode' => false,
         'paymentMethodGuid' => false,
@@ -36,6 +40,7 @@ class GetListOfOrders extends PageableGet
         'changeTimeTo' => false,
         'sourceId' => false,
         'orderCodes' => false,
+        'sort' => false,
     ];
 
     public function getRequestEntityClass(): null
