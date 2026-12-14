@@ -21,7 +21,9 @@ class GetStockMovements extends PageableGet
         'itemsPerPage' => false,
         'lastId' => false,
         'changeTimeFrom' => false,
+        'changeTimeTo' => false,
         'orderCode' => false,
+        'code' => false,
         'include' => false,
     ];
 
