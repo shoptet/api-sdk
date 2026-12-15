@@ -36,6 +36,7 @@ class EndpointMap
             '/api/proof-payments/{code}' => 'Shoptet\Api\Sdk\Php\Endpoint\ProofPayments\DeleteProofPayment',
             '/api/credit-notes/{code}' => 'Shoptet\Api\Sdk\Php\Endpoint\CreditNotes\DeleteCreditNote',
             '/api/credit-notes/{code}/item/{id}' => 'Shoptet\Api\Sdk\Php\Endpoint\CreditNotes\DeleteCreditNoteItem',
+            '/api/suppliers/{guid}' => 'Shoptet\Api\Sdk\Php\Endpoint\Suppliers\DeleteSupplier',
             '/api/brands/{code}' => 'Shoptet\Api\Sdk\Php\Endpoint\Brands\DeleteBrand',
             '/api/customers/{guid}' => 'Shoptet\Api\Sdk\Php\Endpoint\Customers\DeleteCustomer',
             '/api/customers/{guid}/accounts/{accountGuid}' => 'Shoptet\Api\Sdk\Php\Endpoint\CustomerAccounts\DeleteCustomerAccount',

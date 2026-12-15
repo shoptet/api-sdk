@@ -2030,6 +2030,9 @@ require_once __DIR__ . '/src/Endpoint/Stocks/UpdateQuantityInStockResponse/Updat
 require_once __DIR__ . '/src/Endpoint/Suppliers/CreateSupplier.php';
 require_once __DIR__ . '/src/Endpoint/Suppliers/CreateSupplierRequest/CreateSupplierRequest.php';
 require_once __DIR__ . '/src/Endpoint/Suppliers/CreateSupplierResponse/CreateSupplierResponse.php';
+require_once __DIR__ . '/src/Endpoint/Suppliers/DeleteSupplier.php';
+require_once __DIR__ . '/src/Endpoint/Suppliers/DeleteSupplierResponse/DeleteSupplierResponse.php';
+require_once __DIR__ . '/src/Endpoint/Suppliers/DeleteSupplierResponse/DeleteSupplierResponse/Data.php';
 require_once __DIR__ . '/src/Endpoint/Suppliers/GetDetailOfSupplier.php';
 require_once __DIR__ . '/src/Endpoint/Suppliers/GetDetailOfSupplierResponse/GetDetailOfSupplierResponse.php';
 require_once __DIR__ . '/src/Endpoint/Suppliers/GetListOfSuppliers.php';
