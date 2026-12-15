@@ -72,6 +72,7 @@ use Shoptet\Api\Sdk\Php\Endpoint\CreditNotes\DeleteCreditNote;
 use Shoptet\Api\Sdk\Php\Endpoint\CreditNotes\DeleteCreditNoteItem;
 use Shoptet\Api\Sdk\Php\Endpoint\CreditNotes\DownloadCreditNoteAsIsdoc;
 use Shoptet\Api\Sdk\Php\Endpoint\CreditNotes\DownloadCreditNotePdf;
+use Shoptet\Api\Sdk\Php\Endpoint\CreditNotes\DownloadCreditNotePeppolXml;
 use Shoptet\Api\Sdk\Php\Endpoint\CreditNotes\GetCreditNoteDetail;
 use Shoptet\Api\Sdk\Php\Endpoint\CreditNotes\GetLastCreditNoteChanges;
 use Shoptet\Api\Sdk\Php\Endpoint\CreditNotes\GetListOfAllCreditNotes;
@@ -214,6 +215,7 @@ use Shoptet\Api\Sdk\Php\Endpoint\Invoices\CreateInvoiceFromProformaInvoice;
 use Shoptet\Api\Sdk\Php\Endpoint\Invoices\CreateInvoiceFromProformaInvoiceRequest\CreateInvoiceFromProformaInvoiceRequest;
 use Shoptet\Api\Sdk\Php\Endpoint\Invoices\DownloadInvoiceAsIsdoc;
 use Shoptet\Api\Sdk\Php\Endpoint\Invoices\DownloadInvoiceAsPdf;
+use Shoptet\Api\Sdk\Php\Endpoint\Invoices\DownloadInvoicePeppolXml;
 use Shoptet\Api\Sdk\Php\Endpoint\Invoices\GetInvoiceDetail;
 use Shoptet\Api\Sdk\Php\Endpoint\Invoices\GetLastInvoiceChanges;
 use Shoptet\Api\Sdk\Php\Endpoint\Invoices\GetListOfAllInvoices;
@@ -390,6 +392,7 @@ use Shoptet\Api\Sdk\Php\Endpoint\ProofPayments\CreateProofPaymentRequest\CreateP
 use Shoptet\Api\Sdk\Php\Endpoint\ProofPayments\DeleteProofPayment;
 use Shoptet\Api\Sdk\Php\Endpoint\ProofPayments\DownloadProofOfPaymentPdf;
 use Shoptet\Api\Sdk\Php\Endpoint\ProofPayments\DownloadProofPaymentAsIsdoc;
+use Shoptet\Api\Sdk\Php\Endpoint\ProofPayments\DownloadProofPaymentPeppolXml;
 use Shoptet\Api\Sdk\Php\Endpoint\ProofPayments\GetLastProofPaymentsChanges;
 use Shoptet\Api\Sdk\Php\Endpoint\ProofPayments\GetListOfAllProofPayments;
 use Shoptet\Api\Sdk\Php\Endpoint\ProofPayments\GetListOfProofPayments;
@@ -5056,6 +5059,28 @@ class Sdk
     }
 
     /**
+     * @param string $code [2018000004]
+     * @param array{
+     *     language?: string,
+     * } $queryParams
+     *
+     * @return ResponseInterface
+     *
+     * @throws LogicException
+     * @throws RuntimeException
+     *
+     * @see https://api.docs.shoptet.com/shoptet-api/openapi/Invoices/downloadinvoicepeppolxml
+     */
+    public static function downloadInvoicePeppolXml(string $code, array $queryParams = []): ResponseInterface
+    {
+        return self::getEndpointFactory()
+            ->createEndpoint(DownloadInvoicePeppolXml::class)
+            ->addPathParam('code', $code)
+            ->setQueryParams($queryParams)
+            ->execute();
+    }
+
+    /**
      * @param array{
      *     language?: string,
      *     page?: int,
@@ -5536,6 +5561,28 @@ class Sdk
     }
 
     /**
+     * @param string $code [P-2015000248-01]
+     * @param array{
+     *     language?: string,
+     * } $queryParams
+     *
+     * @return ResponseInterface
+     *
+     * @throws LogicException
+     * @throws RuntimeException
+     *
+     * @see https://api.docs.shoptet.com/shoptet-api/openapi/Proof-payments/downloadproofpaymentpeppolxml
+     */
+    public static function downloadProofPaymentPeppolXml(string $code, array $queryParams = []): ResponseInterface
+    {
+        return self::getEndpointFactory()
+            ->createEndpoint(DownloadProofPaymentPeppolXml::class)
+            ->addPathParam('code', $code)
+            ->setQueryParams($queryParams)
+            ->execute();
+    }
+
+    /**
      * @param array{
      *     language?: string,
      *     page?: int,
@@ -5904,6 +5951,28 @@ class Sdk
     {
         return self::getEndpointFactory()
             ->createEndpoint(DownloadCreditNoteAsIsdoc::class)
+            ->addPathParam('code', $code)
+            ->setQueryParams($queryParams)
+            ->execute();
+    }
+
+    /**
+     * @param string $code [0000000002]
+     * @param array{
+     *     language?: string,
+     * } $queryParams
+     *
+     * @return ResponseInterface
+     *
+     * @throws LogicException
+     * @throws RuntimeException
+     *
+     * @see https://api.docs.shoptet.com/shoptet-api/openapi/Credit-notes/downloadcreditnotepeppolxml
+     */
+    public static function downloadCreditNotePeppolXml(string $code, array $queryParams = []): ResponseInterface
+    {
+        return self::getEndpointFactory()
+            ->createEndpoint(DownloadCreditNotePeppolXml::class)
             ->addPathParam('code', $code)
             ->setQueryParams($queryParams)
             ->execute();
