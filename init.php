@@ -576,6 +576,7 @@ require_once __DIR__ . '/src/Endpoint/CreditNotes/DeleteCreditNoteResponse/Delet
 require_once __DIR__ . '/src/Endpoint/CreditNotes/DeleteCreditNoteResponse/DeleteCreditNoteResponse/Data.php';
 require_once __DIR__ . '/src/Endpoint/CreditNotes/DownloadCreditNoteAsIsdoc.php';
 require_once __DIR__ . '/src/Endpoint/CreditNotes/DownloadCreditNotePdf.php';
+require_once __DIR__ . '/src/Endpoint/CreditNotes/DownloadCreditNotePeppolXml.php';
 require_once __DIR__ . '/src/Endpoint/CreditNotes/GetCreditNoteDetail.php';
 require_once __DIR__ . '/src/Endpoint/CreditNotes/GetCreditNoteDetailResponse/GetCreditNoteDetailResponse.php';
 require_once __DIR__ . '/src/Endpoint/CreditNotes/GetCreditNoteDetailResponse/GetCreditNoteDetailResponse/Data.php';
@@ -1171,6 +1172,7 @@ require_once __DIR__ . '/src/Endpoint/Invoices/CreateInvoiceFromProformaInvoiceR
 require_once __DIR__ . '/src/Endpoint/Invoices/CreateInvoiceFromProformaInvoiceResponse/CreateInvoiceFromProformaInvoiceResponse/Data.php';
 require_once __DIR__ . '/src/Endpoint/Invoices/DownloadInvoiceAsIsdoc.php';
 require_once __DIR__ . '/src/Endpoint/Invoices/DownloadInvoiceAsPdf.php';
+require_once __DIR__ . '/src/Endpoint/Invoices/DownloadInvoicePeppolXml.php';
 require_once __DIR__ . '/src/Endpoint/Invoices/GetInvoiceDetail.php';
 require_once __DIR__ . '/src/Endpoint/Invoices/GetInvoiceDetailResponse/GetInvoiceDetailResponse.php';
 require_once __DIR__ . '/src/Endpoint/Invoices/GetInvoiceDetailResponse/GetInvoiceDetailResponse/Data.php';
@@ -1753,6 +1755,7 @@ require_once __DIR__ . '/src/Endpoint/ProofPayments/DeleteProofPaymentResponse/D
 require_once __DIR__ . '/src/Endpoint/ProofPayments/DeleteProofPaymentResponse/DeleteProofPaymentResponse/Data.php';
 require_once __DIR__ . '/src/Endpoint/ProofPayments/DownloadProofOfPaymentPdf.php';
 require_once __DIR__ . '/src/Endpoint/ProofPayments/DownloadProofPaymentAsIsdoc.php';
+require_once __DIR__ . '/src/Endpoint/ProofPayments/DownloadProofPaymentPeppolXml.php';
 require_once __DIR__ . '/src/Endpoint/ProofPayments/GetLastProofPaymentsChanges.php';
 require_once __DIR__ . '/src/Endpoint/ProofPayments/GetLastProofPaymentsChangesResponse/GetLastProofPaymentsChangesResponse.php';
 require_once __DIR__ . '/src/Endpoint/ProofPayments/GetLastProofPaymentsChangesResponse/GetLastProofPaymentsChangesResponse/Data.php';
