@@ -452,6 +452,7 @@ use Shoptet\Api\Sdk\Php\Endpoint\Stocks\UpdateQuantityInStock;
 use Shoptet\Api\Sdk\Php\Endpoint\Stocks\UpdateQuantityInStockRequest\UpdateQuantityInStockRequest;
 use Shoptet\Api\Sdk\Php\Endpoint\Suppliers\CreateSupplier;
 use Shoptet\Api\Sdk\Php\Endpoint\Suppliers\CreateSupplierRequest\CreateSupplierRequest;
+use Shoptet\Api\Sdk\Php\Endpoint\Suppliers\DeleteSupplier;
 use Shoptet\Api\Sdk\Php\Endpoint\Suppliers\GetDetailOfSupplier;
 use Shoptet\Api\Sdk\Php\Endpoint\Suppliers\GetListOfSuppliers;
 use Shoptet\Api\Sdk\Php\Endpoint\Suppliers\UpdateSupplier;
@@ -6552,6 +6553,29 @@ class Sdk
             ->createEndpoint(UpdateSupplier::class)
             ->addPathParam('guid', $guid)
             ->setBody($requestBody)
+            ->setQueryParams($queryParams)
+            ->execute();
+    }
+
+    /**
+     * @param string $guid [99519865-dd44-11ea-8ad3-08002746ad91] supplier GUID
+     * @param array{
+     *     language?: string,
+     *     force?: string,
+     * } $queryParams
+     *
+     * @return ResponseInterface
+     *
+     * @throws LogicException
+     * @throws RuntimeException
+     *
+     * @see https://api.docs.shoptet.com/shoptet-api/openapi/Suppliers/deletesupplier
+     */
+    public static function deleteSupplier(string $guid, array $queryParams = []): ResponseInterface
+    {
+        return self::getEndpointFactory()
+            ->createEndpoint(DeleteSupplier::class)
+            ->addPathParam('guid', $guid)
             ->setQueryParams($queryParams)
             ->execute();
     }
