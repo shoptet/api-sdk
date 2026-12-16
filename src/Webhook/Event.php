@@ -52,6 +52,9 @@ enum Event: string
     case ORDER_DELETE = 'order:delete';
     case ORDER_PAID = 'order:paid';
     case ORDER_UPDATE = 'order:update';
+    case ORDER_GIFT_CREATE = 'orderGift:create';
+    case ORDER_GIFT_UPDATE = 'orderGift:update';
+    case ORDER_GIFT_DELETE = 'orderGift:delete';
     case ORDER_HISTORY_REMARKS_CHANGE = 'orderHistoryRemarks:change';
     case ORDER_STATUSES_LIST_CHANGE = 'orderStatusesList:change';
     case PAYMENT_METHOD_CHANGE = 'paymentMethod:change';
